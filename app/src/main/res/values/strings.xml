@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AI Airdrop Farmer</string>
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_hunter">Hunter</string>
+    <string name="nav_tasks">Tasks</string>
+    <string name="nav_tracker">Tracker</string>
+    <string name="nav_more">More</string>
+    <string name="notif_channel_checkin_name">Check-In Reminders</string>
+    <string name="notif_channel_checkin_desc">Daily, weekly, and custom airdrop farming check-in alerts</string>
+    <string name="notif_channel_deadline_name">Campaign Deadlines</string>
+    <string name="notif_channel_deadline_desc">Alerts before airdrop campaigns and farming tasks expire</string>
+    <string name="notif_channel_scanner_name">Social Scanner Alerts</string>
+    <string name="notif_channel_scanner_desc">New airdrop discoveries, campaigns, and scanner source errors</string>
+    <string name="notif_channel_risk_name">Risk &amp; Scam Alerts</string>
+    <string name="notif_channel_risk_desc">High-priority warnings when the AI Analyst flags high-risk or dangerous airdrop signals</string>
+</resources>

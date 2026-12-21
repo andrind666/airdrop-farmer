@@ -1,0 +1,6 @@
+{
+  "name": "AI Airdrop Farmer",
+  "description": "Local-first crypto airdrop intelligence dashboard with hybrid task automation, Room SQLite tracking, WorkManager check-in reminders, and profit analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
